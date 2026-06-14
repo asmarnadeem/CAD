@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# Checkpoints / runs / features
+checkpoints/
+runs/
+*.pt
+*.pth
+*.ckpt
+
+# Data (features & raw)
+data/feats/
+data/acav/
+*.npy
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+.pytest_cache/

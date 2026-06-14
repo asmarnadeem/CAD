@@ -1,0 +1,14 @@
+# Core (runtime + tests)
+torch>=2.0
+numpy
+pandas
+einops
+pyyaml
+pytest
+
+# Optional, only needed for extracting PANNs/ViT features from raw video.
+# (the training pipeline consumes cached .npy features, mirroring ST-AVQA)
+# timm            # ViT visual backbone
+# transformers    # alt. ViT / text backbones
+# librosa         # audio loading for PANNs
+# torchlibrosa    # PANNs mel front-end

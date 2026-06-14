@@ -1,0 +1,32 @@
+# CAD default hyper-parameters (Nadeem et al., WACV 2024, Section 4.2 + supplementary)
+
+model:
+  dim: 512                 # hidden / cross-attention dim
+  num_heads: 8
+  word_embed_size: 300     # GloVe
+  audio_dim: 2048          # PANNs
+  vis_dim: 768             # ViT
+  num_answers: 42
+  num_time_classes: 60     # AVFA cues per stitched clip
+  # Contextual Block knobs (supplementary Figs. 1-3)
+  feature_select_prob: 0.8 # 80% of visual features routed through the block
+  mask_prob: 0.9           # 90% masked to zero
+  threshold_ratio: 0.9     # th = max(f_m) * 0.9
+
+train:
+  lr: 1.0e-4
+  batch_size: 64
+  epochs: 25
+  step_size: 8
+  gamma: 0.1
+  seed: 1
+
+pretrain:
+  lr: 1.0e-4
+  batch_size: 64
+  epochs: 10
+  positive_prob: 0.6       # positive/negative pair sampling 60/40
+
+audio:
+  sample_rate: 32000       # 32 kHz (Section 4.2)
+  frames_per_second: 15    # visual sampling rate
