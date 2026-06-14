@@ -58,7 +58,7 @@ data/
     vit_14x14/<video_id>.npy    # [60, 196, 768]
 ```
 
-1. **(optional) AVFA pre-training** on ACAV100M (music category, stitched 60s clips):
+1. **AVFA pre-training** on ACAV100M (music category, stitched 60s clips):
    ```bash
    python -m cad.pretrain --manifest data/acav/manifest.json \
        --audio-dir data/acav/panns --visual-dir data/acav/vit \
